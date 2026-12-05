@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "random-stuff",
+	"version": "${version}",
+	"name": "random-stuff",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/random-stuff/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ramodstuff.modid.RandomStuff"
+		],
+		"client": [
+			"ramodstuff.modid.client.RandomStuffClient"
+		],
+		"fabric-datagen": [
+			"ramodstuff.modid.client.RandomStuffDataGenerator"
+		]
+	},
+	"mixins": [
+		"random-stuff.mixins.json",
+		{
+			"config": "random-stuff.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
